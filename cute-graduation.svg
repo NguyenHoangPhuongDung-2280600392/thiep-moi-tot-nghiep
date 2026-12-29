@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="title desc">
+  <title id="title">Chibi Phương Dung</title>
+  <desc id="desc">Cô gái chibi tóc đen dài, mặc áo đỏ rượu vang, trên nền pastel vui tươi với hoa và ngôi sao.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7f4"/>
+      <stop offset=".52" stop-color="#ffe4e9"/>
+      <stop offset="1" stop-color="#f7c8d3"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c9223b"/>
+      <stop offset="1" stop-color="#8d1429"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.7">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#8f3449" flood-opacity=".16"/>
+    </filter>
+    <g id="sparkle" fill="#fffdf9">
+      <path d="M0-22 5-5 22 0 5 5 0 22-5 5-22 0-5-5Z"/>
+    </g>
+    <g id="flower">
+      <g fill="#fffaf4">
+        <ellipse cy="-17" rx="8" ry="13"/><ellipse cy="17" rx="8" ry="13"/>
+        <ellipse cx="-17" rx="13" ry="8"/><ellipse cx="17" rx="13" ry="8"/>
+        <ellipse cx="-12" cy="-12" rx="8" ry="12" transform="rotate(-45 -12 -12)"/>
+        <ellipse cx="12" cy="-12" rx="8" ry="12" transform="rotate(45 12 -12)"/>
+        <ellipse cx="-12" cy="12" rx="8" ry="12" transform="rotate(45 -12 12)"/>
+        <ellipse cx="12" cy="12" rx="8" ry="12" transform="rotate(-45 12 12)"/>
+      </g>
+      <circle r="8" fill="#efb84f"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="1500" fill="url(#sky)"/>
+  <circle cx="1020" cy="265" r="148" fill="#fff7d9" opacity=".8"/>
+  <circle cx="170" cy="1150" r="230" fill="#f5bac8" opacity=".35"/>
+  <path d="M0 1040c184-92 305 54 465-4s262-94 412-2 237 88 323 22v444H0Z" fill="#fff9f6" opacity=".78"/>
+  <path d="M0 1220c180-100 356 19 524-32s343-54 676 44v268H0Z" fill="#efb8c5" opacity=".34"/>
+
+  <g opacity=".95">
+    <use href="#sparkle" x="172" y="280" transform="translate(172 280) scale(1.05)"/>
+    <use href="#sparkle" transform="translate(1010 540) scale(.68)" fill="#efb84f"/>
+    <use href="#sparkle" transform="translate(205 760) scale(.62)" fill="#fffdf9"/>
+    <use href="#sparkle" transform="translate(1005 1020) scale(.85)" fill="#c9223b"/>
+    <use href="#sparkle" transform="translate(360 1080) scale(.5)" fill="#efb84f"/>
+    <use href="#sparkle" transform="translate(830 230) scale(.48)" fill="#c9223b"/>
+    <circle cx="295" cy="450" r="9" fill="#efb84f"/><circle cx="935" cy="390" r="8" fill="#c9223b"/>
+    <circle cx="910" cy="840" r="11" fill="#efb84f"/><circle cx="280" cy="945" r="7" fill="#c9223b"/>
+    <circle cx="745" cy="175" r="7" fill="#fff"/><circle cx="1080" cy="720" r="7" fill="#fff"/>
+  </g>
+
+  <g fill="#c9223b" opacity=".82">
+    <path d="M276 558c-23-34-79-2-28 43l28 24 28-24c51-45-5-77-28-43Z"/>
+    <path d="M933 690c-18-27-63-2-23 35l23 19 23-19c40-33-5-62-23-35Z" transform="scale(.8) translate(230 170)"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="605" cy="1322" rx="294" ry="52" fill="#a94459" opacity=".13"/>
+    <!-- Tóc dài -->
+    <path d="M402 714c-30-190 61-314 207-322 163-9 232 119 204 340l-27 292c-8 91-66 166-175 166H499c-70-38-95-96-91-183Z" fill="#21191d"/>
+    <!-- Cổ và áo -->
+    <path d="M537 873h138l39 94c95 21 169 68 193 173l40 182H304l43-181c24-105 98-152 193-174Z" fill="url(#dress)"/>
+    <!-- Tay áo phồng giống chiếc áo đỏ rượu vang trong ảnh -->
+    <path d="M446 953c-49-28-95-4-112 43-17 47 7 91 57 104l77-55Z" fill="url(#dress)"/>
+    <path d="M722 953c49-28 95-4 112 43 17 47-7 91-57 104l-77-55Z" fill="url(#dress)"/>
+    <path d="M531 871c29 35 112 44 153 0l26 102c-55 60-153 63-207 0Z" fill="#f4c9b7"/>
+    <path d="M506 944c50 39 159 41 210 0l35 108c-87 74-198 74-283 0Z" fill="#f4c9b7"/>
+    <path d="M521 971c53 36 128 39 180 0l30 153c-67 43-169 42-239 0Z" fill="url(#dress)"/>
+    <!-- Mặt -->
+    <path d="M474 615c2-120 61-190 139-190 88 0 150 76 148 195l-3 94c-5 110-71 182-146 182-79 0-141-73-144-183Z" fill="#f5cdbb"/>
+    <!-- Mái tóc hai bên -->
+    <path d="M468 642c-22-122-3-239 53-302 39-43 96-67 157-54 116 23 167 123 155 294-5 60-16 104-30 145l-24-51-20-197c-55 25-125 20-185-8-17 77-49 123-91 160l-3 178-35-21c-20-51-28-95-27-144Z" fill="#21191d"/>
+    <path d="M465 611c-42 57-42 174-20 257l37 62 10-185Z" fill="#21191d"/>
+    <path d="M764 607c40 66 42 175 12 267l-38 54 8-202Z" fill="#21191d"/>
+    <!-- Gương mặt tươi tắn -->
+    <ellipse cx="545" cy="662" rx="10" ry="13" fill="#302329"/>
+    <ellipse cx="678" cy="662" rx="10" ry="13" fill="#302329"/>
+    <circle cx="548" cy="658" r="3" fill="#fff"/><circle cx="681" cy="658" r="3" fill="#fff"/>
+    <path d="M585 718c14 10 30 10 44 0" fill="none" stroke="#b65a58" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="516" cy="709" rx="18" ry="9" fill="#e88f91" opacity=".5"/>
+    <ellipse cx="712" cy="709" rx="18" ry="9" fill="#e88f91" opacity=".5"/>
+    <!-- Quai túi nhỏ trên vai -->
+    <path d="M786 963c26 50 37 111 37 180v85" fill="none" stroke="#292126" stroke-width="20" stroke-linecap="round"/>
+    <path d="M786 963c26 50 37 111 37 180v85" fill="none" stroke="#4b3840" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  </g>
+
+  <g transform="translate(270 1190) rotate(-13)"><use href="#flower"/></g>
+  <g transform="translate(927 1210) rotate(9) scale(1.25)"><use href="#flower"/></g>
+  <g transform="translate(200 1320) scale(.7)"><use href="#flower"/></g>
+  <g transform="translate(1030 1350) scale(.75)"><use href="#flower"/></g>
+  <path d="M190 1214c-42-57-71-78-107-90m116 114c-11-72-4-112 16-144m692 115c43-52 77-68 114-73m-122 101c3-70-9-109-34-138" fill="none" stroke="#5d8b6d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M96 1117c-22-36-9-56 22-72 27 26 28 50-22 72Zm38 33c-5-42 15-55 52-51 8 35-5 55-52 51Zm746 85c32-29 56-23 72 8-19 30-42 34-72-8Zm66-28c15-39 39-42 67-18-9 35-31 46-67 18Z" fill="#79a77e"/>
+
+  <g transform="translate(514 277)">
+    <rect x="-58" y="-36" width="116" height="72" rx="12" fill="#fffdf9" stroke="#c9223b" stroke-width="5" transform="rotate(-8)"/>
+    <path d="M-34-9h58m-58 18h43" stroke="#c9223b" stroke-width="5" stroke-linecap="round"/>
+    <path d="m37-39 27 21-27 21" fill="none" stroke="#efb84f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
